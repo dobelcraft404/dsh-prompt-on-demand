@@ -1,0 +1,4 @@
+- insert:
+    - id: prompt-on-demand
+      name: '@local/dsh-prompt-on-demand'
+      config: {}

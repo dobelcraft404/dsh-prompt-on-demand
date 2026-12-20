@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "On-demand prompt library",
+    "description": "Replaces the bulky assembled system prompt with a tiny resident core, archives every original section into a local Markdown library, and exposes catalog, search and paged reading through the read-only prompt_read tool. Keeps runtime safety contexts, archives skill catalogs on demand, and leaves complete prompts owned by other harnesses untouched."
+  }
+}

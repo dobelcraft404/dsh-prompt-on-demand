@@ -1,0 +1,31 @@
+{
+  "name": "@local/dsh-prompt-on-demand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Keep only a tiny core system prompt resident; archive the assembled sections into a local prompt library and expose them through one read-only prompt_read tool. Optional skill catalogs are archived and removed from the model request.",
+  "engines": {
+    "dsh": "^0.2.3-alpha.4 || ^0.3.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "core.md",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test test/plugin.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
